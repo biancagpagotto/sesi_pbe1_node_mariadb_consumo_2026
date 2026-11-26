@@ -56,6 +56,14 @@ O projeto Gestão de Consumo de Energia é uma API desenvolvida para cadastrar e
 
 ![Listar](docs/testes/listar_usuario_energia.png)
 
+### Procurar Usuário por ID
+
+![Procurar Usuário](docs/testes/procurar_usuario_por_id.png)
+
+### Alterar Usuário
+
+![Alterar Usuário](docs/testes/alterar_usuario.png)
+
 ### Cadastro de Consumo
 
 ![Cadastro consumo](docs/testes/cadastrar_consumo.png)
@@ -67,3 +75,7 @@ O projeto Gestão de Consumo de Energia é uma API desenvolvida para cadastrar e
 ### Resumo da Média de Consumo
 
 ![Resumo consumo](docs/testes/resumo_consumo.png)
+
+### Deletar Consumo
+
+![Deletar Consumo](docs/testes/deletar_consumo.png)
